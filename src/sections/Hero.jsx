@@ -29,7 +29,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6 }}
-            className="order-1 lg:order-2 flex justify-start lg:justify-end"
+            className="order-1 lg:order-2 flex justify-center lg:justify-end"
           >
             <div className="relative w-36 h-36 sm:w-48 sm:h-48 lg:w-64 lg:h-64 xl:w-72 xl:h-72 p-1.5 rounded-full border border-accent/35">
               <div className="relative w-full h-full rounded-full overflow-hidden border border-border bg-surface">
