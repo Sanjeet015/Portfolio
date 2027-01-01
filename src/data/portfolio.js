@@ -11,6 +11,8 @@ export const portfolio = {
 
   email: "sanjeetsonyeye1234@gmail.com",
   location: "Bhopal, India",
+  resumeUrl:
+    "https://drive.google.com/file/d/1m0HRy9OIjb49LaSj4ndAH34pzslNLZrV/view?usp=drive_link",
 
   education: [
     {

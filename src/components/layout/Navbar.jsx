@@ -3,6 +3,7 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import ThemeToggle from "../ui/ThemeToggle";
 import { navLinks } from "../../data/navigation";
+import { portfolio } from "../../data/portfolio";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -67,8 +68,9 @@ export default function Navbar() {
           <ThemeToggle />
 
           <a
-            href="/resume.pdf"
-            download
+            href={portfolio.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden lg:flex items-center gap-2 text-sm font-medium text-accent hover:opacity-75 transition-opacity"
           >
             Resume
@@ -119,8 +121,9 @@ export default function Navbar() {
               <div className="border-t border-border mt-3 pt-4">
 
                 <a
-                  href="/resume.pdf"
-                  download
+                  href={portfolio.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setIsMenuOpen(false)}
                   className="flex items-center gap-2 text-accent font-medium"
                 >

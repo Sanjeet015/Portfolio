@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
-import { ArrowUpRight, Download } from "lucide-react";
+import { ArrowUpRight, ExternalLink } from "lucide-react";
 
 import profileImage from "../assets/profile.png";
 import { portfolio } from "../data/portfolio";
@@ -83,12 +83,13 @@ export default function Hero() {
               </a>
 
               <a
-                href="/resume.pdf"
-                download
+                href={portfolio.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 border border-border rounded-md text-foreground text-sm hover:bg-surface hover:border-accent/40 transition-colors"
               >
                 Resume
-                <Download size={16} />
+                <ExternalLink size={15} />
               </a>
 
               <span
